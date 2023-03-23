@@ -10,13 +10,9 @@
 # What project integration needs to accomplish 
 
 - Moving things on the project board and closing the actual issue. 
-
 - Name Milestones along with each Sprint 
-
 - Don’t use broad phrases in issues. 
-
 - Do issues from the user’s perspective. 
-
--Use issues to explain what’s going on. How we set it up.
+- Use issues to explain what’s going on. How we set it up.
 
  
