@@ -2,9 +2,9 @@ Welcome to the the_big_bang wiki!
 
 # Sprint Meeting 1 
 
- Good Entry point of what we are doing with the product. 
+ -Good Entry point of what we are doing with the product. 
 
-# -Project Board  
+ -Project Board  
 
 # -Story Card and ReadMe 
 
