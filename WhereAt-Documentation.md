@@ -2,27 +2,14 @@ Welcome to the the_big_bang wiki!
 
 # Sprint Meeting 1 
 
- -Good Entry point of what we are doing with the product. 
-
- -Project Board  
-
-# -Story Card and ReadMe 
-
-# -User Story 
-
-- “As a so and so” what am I trying to do? 
-
-- ReadMe can contain some photos and a to do list. 
-
+- Good Entry point of what we are doing with the product. 
+- Update tasks on project board and figure out how to get them connected so issues update as we progress. 
+- Need to create a story card on our ReadME and change ReadME to be a general tutorial or overview of our PRODUCT
 - Provide Wiki Link. Contained in GitHub 
+- **User Story** - “As a so and so” what am I trying to do?
+ 
 
-- Use links 
-
-- Provide Scrum Notes 
-
-- Provide resources  
-
-# Integrate Issue Actions with project 
+# What project integration needs to accomplish 
 
 -Moving things on the project board and closing the actual issue. 
 
