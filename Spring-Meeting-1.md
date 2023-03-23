@@ -1,4 +1,4 @@
-# Notes from our first meeting 
+# General Notes
 
 - Good Entry point of what we are doing with the product. 
 - Update tasks on project board and figure out how to get them connected so issues update as we progress. 
