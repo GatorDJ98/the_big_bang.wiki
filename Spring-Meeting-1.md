@@ -1,4 +1,4 @@
-# Notes from first meeting 
+# Notes from our first meeting 
 
 - Good Entry point of what we are doing with the product. 
 - Update tasks on project board and figure out how to get them connected so issues update as we progress. 
