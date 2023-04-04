@@ -23,3 +23,4 @@
 - Maybe add WhereIs (Dr. Cumbie's suggestion).
 - Possibly add text message notifications.
 - Plan out Sprint 2.
+- Make sure our secrets are gone and out of side.
