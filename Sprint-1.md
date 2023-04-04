@@ -21,4 +21,4 @@
 - Have to figure out how to link issues with project.
 - Take items from other repos if needed.
 - Maybe add WhereIs (Dr. Cumbie's suggestion).
- 
+- Possibly add text message notifications.
