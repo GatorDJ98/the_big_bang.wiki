@@ -4,4 +4,12 @@
 - Nathan Brown
 - Natalie Daniel
 
-**To be updated in the future with more information....**
+# **David Odle**
+<Description Here>
+
+# **Nathan Brown**
+<Description Here>
+
+# **Natalie Daniel**
+<Description Here>
+
