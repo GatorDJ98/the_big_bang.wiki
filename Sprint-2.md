@@ -1,5 +1,15 @@
 # General Notes
 
-# Something goes here
+Create New Issues 
+Integrate Issues into next Milestone
+Use Issue Cards to highlight Problems
+Demonstrate Issues Closing during Presentation
+Retrieve .gitignore
+Add Secret .env file on gitgub
+Put secrets file on Render (Done)
+Implement more app features other than location and name.
+Implement Sleek Card Design
+
+
 
 # Sprint 2 Review
