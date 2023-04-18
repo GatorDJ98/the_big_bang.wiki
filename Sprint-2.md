@@ -17,6 +17,9 @@
 - More realistic app look.
 - Add to items at top of page and not the bottom.
 - JavaScriptBook.com helpful search filtering examples. Chapter 7 Jquery examples.
+- Discuss Presentation strategy with the team.
+- Pick topics to discuss. Review Presentation guidelines. 
+
 
 
 
